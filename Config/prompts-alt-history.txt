@@ -1,0 +1,221 @@
+{
+  "topics": [
+    {
+      "id": "rome_never_fell",
+      "title": "What If Rome Never Fell?",
+      "short_pitch": "Explore a world where the Western Roman Empire survives its crises and continues into the modern era.",
+      "era": "Antiquity",
+      "tags": ["rome", "empire", "europe", "late_antiquity"]
+    },
+    {
+      "id": "napoleon_won_waterloo",
+      "title": "What If Napoleon Won at Waterloo?",
+      "short_pitch": "Follow an alternate 19th century shaped by a victorious Napoleon and a surviving French Empire.",
+      "era": "19th Century",
+      "tags": ["napoleon", "france", "europe", "waterloo"]
+    },
+    {
+      "id": "axial_age_superstate",
+      "title": "What If a Single Empire United the Axial Age?",
+      "short_pitch": "Imagine a world where one superstate unites Greece, Persia, India, and China during the Axial Age.",
+      "era": "Antiquity",
+      "tags": ["greece", "persia", "india", "china", "philosophy"]
+    },
+    {
+      "id": "alexander_lived_longer",
+      "title": "What If Alexander the Great Lived to Old Age?",
+      "short_pitch": "Trace a world where Alexander consolidates his empire, redefining borders, cultures, and languages.",
+      "era": "Antiquity",
+      "tags": ["alexander", "hellenistic", "empire"]
+    },
+    {
+      "id": "vikings_colonized_america",
+      "title": "What If the Vikings Colonized America?",
+      "short_pitch": "Explore a North Atlantic world where Norse settlements become permanent powers in the Americas.",
+      "era": "Middle Ages",
+      "tags": ["vikings", "north_america", "colonization"]
+    },
+    {
+      "id": "byzantium_superpower",
+      "title": "What If Byzantium Became the Dominant Superpower?",
+      "short_pitch": "A timeline where Constantinople never falls and becomes the heart of a global Eastern empire.",
+      "era": "Middle Ages",
+      "tags": ["byzantium", "eastern_roman_empire", "orthodox"]
+    },
+    {
+      "id": "china_age_of_discovery",
+      "title": "What If Ming China Led the Age of Discovery?",
+      "short_pitch": "Follow a world where Chinese fleets, not European caravels, chart and dominate the oceans.",
+      "era": "Early Modern",
+      "tags": ["china", "naval", "exploration"]
+    },
+    {
+      "id": "islam_in_europe",
+      "title": "What If al-Andalus Survived and Islam Flourished in Western Europe?",
+      "short_pitch": "A Europe shaped by a lasting Muslim Iberia and its scientific, cultural, and political influence.",
+      "era": "Middle Ages",
+      "tags": ["al_andalus", "europe", "religion", "science"]
+    },
+    {
+      "id": "black_death_avoided",
+      "title": "What If Europe Avoided the Black Death?",
+      "short_pitch": "A slow, subtle reshaping of Europe without the plague, with different demographics and power structures.",
+      "era": "Middle Ages",
+      "tags": ["plague", "epidemic", "demography"]
+    },
+    {
+      "id": "muslim_world_unified",
+      "title": "What If the Medieval Muslim World Unified?",
+      "short_pitch": "Imagine a unified caliphate enduring into modernity, dominating trade, science, and culture.",
+      "era": "Middle Ages",
+      "tags": ["caliphate", "trade", "science"]
+    },
+    {
+      "id": "no_american_revolution",
+      "title": "What If the American Revolution Never Happened?",
+      "short_pitch": "Explore a world where British North America evolves without a war of independence.",
+      "era": "18th Century",
+      "tags": ["british_empire", "colonies", "usa"]
+    },
+    {
+      "id": "confederacy_survived",
+      "title": "What If the Confederacy Survived?",
+      "short_pitch": "A darker alternate world where the American Civil War ends in division and long-term tension.",
+      "era": "19th Century",
+      "tags": ["civil_war", "usa", "slavery"]
+    },
+    {
+      "id": "no_world_war_one",
+      "title": "What If World War I Never Broke Out?",
+      "short_pitch": "Follow a 20th century without the Great War, and how empires, technology, and ideologies evolve.",
+      "era": "20th Century",
+      "tags": ["ww1", "europe", "empires"]
+    },
+    {
+      "id": "axis_victory",
+      "title": "What If the Axis Powers Won World War II?",
+      "short_pitch": "A chilling but slow-paced exploration of a world reshaped by Axis victory.",
+      "era": "20th Century",
+      "tags": ["ww2", "axis", "geopolitics"]
+    },
+    {
+      "id": "cold_war_hot",
+      "title": "What If the Cold War Turned Hot?",
+      "short_pitch": "Imagine a world where the Cold War escalates into open conflict and nuclear tension.",
+      "era": "20th Century",
+      "tags": ["cold_war", "nuclear", "usa", "ussr"]
+    },
+    {
+      "id": "rome_discovers_america",
+      "title": "What If Rome Discovered America?",
+      "short_pitch": "An ancient transatlantic connection and how it reshapes the classical world.",
+      "era": "Antiquity",
+      "tags": ["rome", "america", "exploration"]
+    },
+    {
+      "id": "digital_middle_ages",
+      "title": "What If the Middle Ages Had Digital Technology?",
+      "short_pitch": "A surreal world where knights, monasteries, and merchants live with primitive digital networks.",
+      "era": "Middle Ages (Tech Divergence)",
+      "tags": ["technology", "middle_ages", "culture"]
+    },
+    {
+      "id": "industrial_revolution_delayed",
+      "title": "What If the Industrial Revolution Was Delayed by 200 Years?",
+      "short_pitch": "A slower, more agrarian modern world with very different empires and climate impact.",
+      "era": "18th–20th Century",
+      "tags": ["industry", "technology", "economy"]
+    },
+    {
+      "id": "africa_uncolonized",
+      "title": "What If Africa Was Never Colonized?",
+      "short_pitch": "Explore an Africa shaped by its own empires, trade routes, and borders without European partition.",
+      "era": "Early Modern–Modern",
+      "tags": ["africa", "colonialism", "empire"]
+    },
+    {
+      "id": "indigenous_americas_resist",
+      "title": "What If Indigenous American Civilizations Repelled European Conquest?",
+      "short_pitch": "A world where Aztec, Inca, and other powers adapt, unify, and survive.",
+      "era": "Early Modern",
+      "tags": ["americas", "aztec", "inca", "colonization"]
+    },
+    {
+      "id": "no_mongol_empire",
+      "title": "What If the Mongol Empire Never Formed?",
+      "short_pitch": "Imagine Eurasia without Mongol conquest, and the ripple effects on trade and culture.",
+      "era": "Middle Ages",
+      "tags": ["mongols", "eurasia", "trade"]
+    },
+    {
+      "id": "mongols_conquer_europe",
+      "title": "What If the Mongols Conquered Europe?",
+      "short_pitch": "A united steppe empire extending deep into Europe and its cultural consequences.",
+      "era": "Middle Ages",
+      "tags": ["mongols", "europe", "empire"]
+    },
+    {
+      "id": "no_fall_constantinople",
+      "title": "What If Constantinople Never Fell in 1453?",
+      "short_pitch": "A Byzantine stronghold enduring into the gunpowder age and beyond.",
+      "era": "Early Modern",
+      "tags": ["byzantium", "ottomans", "constantinople"]
+    },
+    {
+      "id": "japan_never_isolates",
+      "title": "What If Japan Never Closed Its Borders?",
+      "short_pitch": "A Japan that stays open to trade and influence from the 1600s onward.",
+      "era": "Early Modern",
+      "tags": ["japan", "trade", "culture"]
+    },
+    {
+      "id": "roman_industrial_age",
+      "title": "What If Rome Sparked an Early Industrial Age?",
+      "short_pitch": "Steam, engineering, and industrial-scale production emerging under the Caesars.",
+      "era": "Antiquity (Tech Divergence)",
+      "tags": ["rome", "technology", "industry"]
+    },
+    {
+      "id": "no_columbian_exchange",
+      "title": "What If the Columbian Exchange Never Happened?",
+      "short_pitch": "A fragmented biological and cultural world without transatlantic exchange.",
+      "era": "Early Modern",
+      "tags": ["columbian_exchange", "americas", "europe"]
+    },
+    {
+      "id": "global_city_states",
+      "title": "What If City-States, Not Nations, Dominated the Modern World?",
+      "short_pitch": "A network of powerful city-states instead of nation-states shaping global politics.",
+      "era": "Modern",
+      "tags": ["geopolitics", "city_states", "modern"]
+    },
+    {
+      "id": "ai_in_19th_century",
+      "title": "What If Primitive AI Emerged in the 19th Century?",
+      "short_pitch": "Early computational machines and pseudo-AI changing industry and empire.",
+      "era": "19th Century (Tech Divergence)",
+      "tags": ["technology", "ai", "industrial_revolution"]
+    },
+    {
+      "id": "global_pax_britannica",
+      "title": "What If the British Empire Evolved into a Peaceful World Federation?",
+      "short_pitch": "An empire that transitions into a global federation instead of fragmenting.",
+      "era": "19th–20th Century",
+      "tags": ["british_empire", "federation", "geopolitics"]
+    },
+    {
+      "id": "no_internet",
+      "title": "What If the Internet Was Never Invented?",
+      "short_pitch": "A late 20th and 21st century connected through slower, more physical networks.",
+      "era": "Modern–Near Future",
+      "tags": ["technology", "internet", "society"]
+    },
+    {
+      "id": "global_religious_syncretism",
+      "title": "What If Major World Religions Merged into a Global Syncretic Faith?",
+      "short_pitch": "Explore a gentle, dreamlike world shaped by a blended spiritual tradition.",
+      "era": "Various",
+      "tags": ["religion", "culture", "society"]
+    }
+  ]
+}

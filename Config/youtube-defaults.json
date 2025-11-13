@@ -1,0 +1,27 @@
+{
+    "default_visibility": "public",
+    "default_category_id": "27",
+    "default_language": "en",
+    "default_playlist_name": "Alternate Histories for Sleep",
+    "base_hashtags": [
+      "alternatehistory",
+      "whathif",
+      "sleepstory",
+      "relaxingnarration",
+      "history",
+      "bedtimestory",
+      "slowtv"
+    ],
+    "affiliate_block_template": [
+      "Affiliate Links (placeholders):",
+      "- Sleep headphones: <ADD LINK>",
+      "- Recommended history audiobook: <ADD LINK>",
+      "- Calm ambient app: <ADD LINK>"
+    ],
+    "default_footer": [
+      "",
+      "Thank you for listening to Alternate Histories for Sleep.",
+      "If this helped you rest, consider subscribing for more calm timelines."
+    ]
+  }
+  

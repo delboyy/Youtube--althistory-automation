@@ -1,0 +1,56 @@
+{
+    "channel_name": "Alternate Histories for Sleep",
+    "colors": {
+      "background_primary": "#050812",
+      "background_secondary": "#111827",
+      "accent_gold": "#D4AF37",
+      "accent_muted": "#8B7355",
+      "text_primary": "#F9FAFB",
+      "text_secondary": "#D1D5DB"
+    },
+    "thumbnail": {
+      "width": 1280,
+      "height": 720,
+      "use_vignette": true,
+      "apply_sepia_overlay": true,
+      "film_grain_strength": 0.35,
+      "title_font": "Cinzel-Bold.ttf",
+      "subtitle_font": "EBGaramond-Regular.ttf",
+      "title_font_size": 120,
+      "subtitle_font_size": 64,
+      "title_max_chars": 24,
+      "text_outline": {
+        "enabled": true,
+        "color": "#000000",
+        "width": 3
+      },
+      "text_shadow": {
+        "enabled": true,
+        "offset_x": 3,
+        "offset_y": 3,
+        "blur_radius": 6,
+        "color": "#000000"
+      },
+      "title_position": "center_lower_third",
+      "logo": {
+        "enabled": false,
+        "path": "assets/logo/moon_icon.png",
+        "position": "top_left"
+      }
+    },
+    "fonts": {
+      "primary_title": "Cinzel",
+      "secondary_title": "Playfair Display",
+      "body": "EB Garamond"
+    },
+    "video": {
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "fps": 30,
+      "apply_film_grain": true,
+      "apply_soft_vignette": true
+    }
+  }
+  
